@@ -1,0 +1,29 @@
+{
+  "name": "react-ts-countdown-hook",
+  "version": "1.0.0",
+  "description": "A custom React countdown hook.",
+  "license": "MIT",
+  "author": "Shamim Hasnain",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shadid06/react-ts-countdown-hook.git"
+  },
+ "main": "dist/useCountdown.js",  
+  "type": "module",
+  "module": "dist/useCountdown.js", 
+  "types": "dist/useCountdown.d.ts", 
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc" 
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0" 
+  },
+  "keywords": ["react", "hook", "countdown", "typescript","ts"],
+ 
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.4",
+    "typescript": "^5.9.3"
+  }
+}

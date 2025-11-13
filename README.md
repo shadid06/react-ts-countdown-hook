@@ -79,3 +79,4 @@ The hook returns an object with the following properties:
 ## License
 
 This project is licensed under the MIT License.
+If you find this project useful, please consider giving it a star on GitHub.
